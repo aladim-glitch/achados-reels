@@ -1,0 +1,75 @@
+{
+ "capa_titulo": [
+  "CONSOLE DO",
+  "DOLPHIN MINI"
+ ],
+ "titulo_tela": "Protetor de Console BYD",
+ "busca": "protetor console byd dolphin mini",
+ "seo": "protetor de silicone console byd dolphin mini",
+ "broll": [
+  "car interior",
+  "electric car console"
+ ],
+ "beneficios": [
+  "Silicone sob medida para o console do BYD Dolphin Mini",
+  "Cobre a área do carregador sem fio",
+  "Cobre os porta-copos"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "CONSOLE DO",
+    "DOLPHIN MINI"
+   ],
+   "fala": "Seu BYD Dolphin Mini não precisa ter o console riscado.",
+   "legenda": "Seu BYD Dolphin Mini não precisa ter o console riscado."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Riscos",
+    "Porta-copos sujos"
+   ],
+   "fala": "Copo e chave marcam o console.",
+   "legenda": "Copo e chave marcam o console."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "PROTETOR DE",
+    "SILICONE"
+   ],
+   "sub": "Sob medida",
+   "fala": "Silicone sob medida pro Dolphin Mini.",
+   "legenda": "Silicone sob medida pro Dolphin Mini."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Área do carregador"
+    ],
+    [
+     "principal",
+     "Porta-copos"
+    ]
+   ],
+   "fala": "Cobre carregador e porta-copos.",
+   "legenda": "Cobre carregador e porta-copos."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ]
+}

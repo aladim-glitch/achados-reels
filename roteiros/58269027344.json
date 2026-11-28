@@ -1,0 +1,80 @@
+{
+ "capa_titulo": [
+  "PAREDE",
+  "SEM GRAÇA?"
+ ],
+ "titulo_tela": "Luminária de Parede LED",
+ "busca": "luminária de parede led",
+ "seo": "luminária de parede led 60cm anel luminoso",
+ "broll": [
+  "living room wall",
+  "cozy home lighting"
+ ],
+ "beneficios": [
+  "Luz de LED 24W com anel luminoso",
+  "3 cores de luz",
+  "Versão com fio ou sem fio",
+  "60 cm, dourada"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "PAREDE",
+    "SEM GRAÇA?"
+   ],
+   "fala": "Sua parede sem graça muda com essa luminária de 60 cm.",
+   "legenda": "Sua parede sem graça muda com essa luminária de 60 cm."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Parede vazia",
+    "Luz fraca"
+   ],
+   "fala": "Parede vazia deixa a sala sem vida.",
+   "legenda": "Parede vazia deixa a sala sem vida."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "LUMINÁRIA",
+    "DE PAREDE"
+   ],
+   "sub": "LED 24W · 60 cm",
+   "fala": "LED com anel luminoso.",
+   "legenda": "LED com anel luminoso."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "3 cores de luz"
+    ],
+    [
+     "principal",
+     "Com ou sem fio"
+    ],
+    [
+     "principal",
+     "Dourada, 60 cm"
+    ]
+   ],
+   "fala": "Três cores de luz, com ou sem fio.",
+   "legenda": "3 cores de luz, com ou sem fio."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ]
+}
