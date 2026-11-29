@@ -1,0 +1,53 @@
+# Aprovacao manual antes de postar: entrega ao Make so os Reels aprovados (que ja passaram no checklist).
+# Use quando a variavel do repositorio APROVACAO_OBRIGATORIA = 1 (Settings > Secrets and variables > Variables).
+# Pelo celular: app do GitHub > achados-reels > Actions > Aprovar Reels > Run workflow.
+name: Aprovar Reels
+
+on:
+  workflow_dispatch:
+    inputs:
+      data:
+        description: "Data dos Reels (AAAA-MM-DD); vazio = hoje"
+        required: false
+      horarios:
+        description: "Horarios aprovados: todos, ou ex.: 08h,12h"
+        required: true
+        default: "todos"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: reels
+  cancel-in-progress: false
+
+jobs:
+  entregar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Baixar os dados do dia (release)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TZ: America/Sao_Paulo
+        run: |
+          DATA="${{ github.event.inputs.data }}"; [ -z "$DATA" ] && DATA=$(date +%F)
+          echo "DATA=$DATA" >> $GITHUB_ENV
+          mkdir -p tmp && gh release download "reels-$DATA" -p "meta-*.json" -p "checklist-*.json" -D tmp
+          for M in tmp/meta-*.json; do
+            H=$(basename "$M" .json | cut -d- -f2)
+            mkdir -p "saida/${DATA}_$H"
+            cp "$M" "saida/${DATA}_$H/meta.json"
+            cp "tmp/checklist-$H.json" "saida/${DATA}_$H/checklist.json"
+          done
+      - name: Entregar ao Make os aprovados
+        env:
+          MAKE_WEBHOOK: ${{ secrets.MAKE_WEBHOOK_URL }}
+          MAKE_TOKEN: ${{ secrets.MAKE_WEBHOOK_TOKEN }}
+          APROVACAO_OBRIGATORIA: "1"
+          APROVADOS: ${{ github.event.inputs.horarios }}
+        run: python entregar.py "$DATA"

@@ -1,0 +1,75 @@
+{
+ "capa_titulo": [
+  "PIPOCA DE",
+  "FESTA CARA?"
+ ],
+ "titulo_tela": "Fardo de Pipoca Doce",
+ "busca": "fardo pipoca doce festa",
+ "seo": "fardo de pipoca doce para festa e lembrancinha",
+ "broll": [
+  "kids birthday party",
+  "popcorn snack"
+ ],
+ "beneficios": [
+  "Pacotinhos de 12 g",
+  "Fardo com 25 ou 50 unidades",
+  "Para festas e revenda"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "PIPOCA DE",
+    "FESTA CARA?"
+   ],
+   "fala": "Você paga caro em pipoca de festa? Esse fardo tem até 50.",
+   "legenda": "Você paga caro em pipoca de festa? Esse fardo tem até 50."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Festa de criança",
+    "Lembrancinha cara"
+   ],
+   "fala": "Lembrancinha de festa pesa no bolso.",
+   "legenda": "Lembrancinha de festa pesa no bolso."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "FARDO DE",
+    "PIPOCA DOCE"
+   ],
+   "sub": "Pacotinhos de 12 g",
+   "fala": "Pipoca doce em pacotinhos de doze gramas.",
+   "legenda": "Pipoca doce em pacotinhos de 12 g."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "25 ou 50 unidades"
+    ],
+    [
+     "principal",
+     "Festa e revenda"
+    ]
+   ],
+   "fala": "Fardo de vinte e cinco ou cinquenta.",
+   "legenda": "Fardo de 25 ou 50."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ]
+}

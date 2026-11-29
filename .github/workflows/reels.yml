@@ -62,12 +62,22 @@ jobs:
             cp "$D/reel.mp4" "reel-$H.mp4"; cp "$D/capa.jpg" "capa-$H.jpg"; cp "$D/story.jpg" "story-$H.jpg"
             gh release upload "$TAG" "reel-$H.mp4" "capa-$H.jpg" "story-$H.jpg" --clobber
           done
+          # checklist antes de publicar: produto no site, link com ID de afiliado, preco/desconto do dia,
+          # #publi, qualidade do video e nota do gancho; o resultado vai para as notas do release
+          python verificar_publicacao.py "$DATA"
+          for D in saida/${DATA}_*; do
+            H=$(basename "$D" | cut -d_ -f2)
+            cp "$D/meta.json" "meta-$H.json"; cp "$D/checklist.json" "checklist-$H.json"
+            gh release upload "$TAG" "meta-$H.json" "checklist-$H.json" --clobber
+          done
           python kit_stories.py "$DATA" > kit.md
+          cat "saida/checklist-$DATA.md" >> kit.md
           gh release edit "$TAG" --notes-file kit.md
       - name: Entregar ao Make
         env:
           MAKE_WEBHOOK: ${{ secrets.MAKE_WEBHOOK_URL }}
           MAKE_TOKEN: ${{ secrets.MAKE_WEBHOOK_TOKEN }}
+          APROVACAO_OBRIGATORIA: ${{ vars.APROVACAO_OBRIGATORIA }}
         run: python entregar.py "$DATA"
       - name: Salvar historico (evita repeticao)
         run: |

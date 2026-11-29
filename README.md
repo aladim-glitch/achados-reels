@@ -12,6 +12,14 @@ Gera e publica 3 Reels por dia (08h, 12h, 19h – Brasília) com achadinhos da S
 5. **GitHub Actions** (`metricas.yml`, a cada 4 h): `metricas.py` coleta o desempenho em 24/48/72 h
    (`estado/metricas.json`) e escreve `estado/relatorio.md`. As próximas variações usam esses dados.
 
+## Checklist e aprovação antes de postar
+- `verificar_publicacao.py` roda no workflow depois de renderizar: produto ainda no site com o mesmo preço,
+  link com o ID de afiliado, desconto coerente, `#publi`, preços da legenda iguais aos do dia, qualidade do vídeo
+  (1080×1920, ≥ 24 fps, 7–90 s, áudio, bitrate) e nota do gancho em português (`qualidade/hookscore_pt.py`,
+  adaptado do instagram-agent-skill, MIT). Resultado nas notas do release; **REPROVADO não vai para o Make**.
+- Aprovação: com a variável `APROVACAO_OBRIGATORIA=1`, nada é entregue ao Make até rodar **Actions › Aprovar Reels**
+  (horários: `todos` ou ex. `08h,12h`). Sem a variável, o fluxo segue automático como antes.
+
 ## Seleção de produtos (`selecao.py`)
 Rodízio das 11 categorias; dentro da categoria vence a maior nota = pontuação do catálogo + desconto ao vivo
 + **potencial de vídeo** (utilidade prática, apelo visual, curiosidade; penaliza peças técnicas/consumíveis)
