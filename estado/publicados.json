@@ -148,5 +148,50 @@
    "trilha": "mixkit-837",
    "duracao": "curta"
   }
+ },
+ {
+  "id": "53601929973",
+  "data": "2026-11-29",
+  "slot": 0,
+  "categoria": "Automotivo",
+  "variante": {
+   "gancho": "usaria",
+   "voz": "antonio",
+   "formato": "problema_solucao",
+   "edicao": "media",
+   "cta": "salva",
+   "trilha": "mixkit-801",
+   "duracao": "media"
+  }
+ },
+ {
+  "id": "58265983105",
+  "data": "2026-11-29",
+  "slot": 1,
+  "categoria": "Mercado",
+  "variante": {
+   "gancho": "resolve",
+   "voz": "thalita",
+   "formato": "problema_solucao",
+   "edicao": "media",
+   "cta": "compraria",
+   "trilha": "mixkit-288",
+   "duracao": "media"
+  }
+ },
+ {
+  "id": "58269027344",
+  "data": "2026-11-29",
+  "slot": 2,
+  "categoria": "Casa e cozinha",
+  "variante": {
+   "gancho": "menos_de",
+   "voz": "francisca",
+   "formato": "problema_solucao",
+   "edicao": "media",
+   "cta": "salva",
+   "trilha": "mixkit-158",
+   "duracao": "media"
+  }
  }
 ]
