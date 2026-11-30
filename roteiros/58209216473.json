@@ -1,0 +1,78 @@
+{
+ "formula": "10",
+ "palavras_chave": [
+  "ímã olho de gato",
+  "unha olho de gato",
+  "ferramentas para unhas"
+ ],
+ "abertura": "Unha olho de gato em casa, com ímã 5D.",
+ "capa_titulo": [
+  "OLHO DE GATO",
+  "EM CASA"
+ ],
+ "titulo_tela": "Ímã 5D Olho de Gato",
+ "busca": "ímã olho de gato unha",
+ "beneficios": [
+  "Ímã automático 5D",
+  "Efeito olho de gato",
+  "Design francês"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "OLHO DE",
+    "GATO EM CASA"
+   ],
+   "fala": "Faz olho de gato em casa? Sem ímã, o efeito não aparece.",
+   "legenda": "Faz olho de gato em casa? Sem ímã, o efeito não aparece."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Gel olho de gato",
+    "precisa de ímã"
+   ],
+   "fala": "Gel olho de gato precisa de ímã.",
+   "legenda": "Gel olho de gato precisa de ímã."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "ÍMÃ 5D",
+    "AUTOMÁTICO"
+   ],
+   "sub": "Efeito magnético automático",
+   "fala": "Esse ímã 5D puxa o efeito sozinho.",
+   "legenda": "Esse ímã 5D puxa o efeito sozinho."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Luz ampla"
+    ],
+    [
+     "principal",
+     "Efeito francês"
+    ]
+   ],
+   "fala": "Dá luz ampla e efeito francês.",
+   "legenda": "Dá luz ampla e efeito francês."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 80.2
+}

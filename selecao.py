@@ -12,6 +12,7 @@ import csv
 import datetime as dt
 import json
 import os
+import re
 import urllib.parse
 import urllib.request
 
@@ -157,6 +158,10 @@ def pontuar(p, ao_vivo):
     return nota
 
 
+# conteudo que nao vira Reel automatico (regras de publicidade): bebidas alcoolicas
+BLOQUEIO = re.compile(r"\b(champagne|espumante|vinho|cerveja|vodka|whisky|gin|licor|cacha[çc]a)\b")
+
+
 def selecionar(data, slot, forcar_id=None):
     catalogo = carregar_catalogo()
     ao_vivo = carregar_site()
@@ -166,7 +171,8 @@ def selecionar(data, slot, forcar_id=None):
         candidatos = [p for p in catalogo if p["id"] == str(forcar_id)]
     else:
         cat = categoria_do_slot(data, slot)
-        candidatos = [p for p in catalogo if p["categoria"] == cat and p["id"] not in usados]
+        candidatos = [p for p in catalogo if p["categoria"] == cat and p["id"] not in usados
+                      and not BLOQUEIO.search(p["nome"].lower())]
 
     validos = []
     for p in candidatos:
