@@ -1,0 +1,78 @@
+{
+ "formula": "2",
+ "palavras_chave": [
+  "jogo de memória",
+  "brinquedo educativo madeira",
+  "jogo de concentração"
+ ],
+ "abertura": "Jogo de memória de madeira com 24 peças.",
+ "capa_titulo": [
+  "TROQUE",
+  "O CELULAR"
+ ],
+ "titulo_tela": "Jogo de Memória Madeira",
+ "busca": "jogo de memória madeira crianças",
+ "beneficios": [
+  "Jogo de memória em madeira",
+  "24 peças",
+  "Brinquedo educativo"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "TROQUE",
+    "O CELULAR"
+   ],
+   "fala": "Troque o celular por esse jogo de memória de 24 peças.",
+   "legenda": "Troque o celular por esse jogo de memória de 24 peças."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Muita tela",
+    "no dia a dia"
+   ],
+   "fala": "Muita tela no dia a dia?",
+   "legenda": "Muita tela no dia a dia?"
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "JOGO DE",
+    "MEMÓRIA"
+   ],
+   "sub": "24 peças e dado colorido",
+   "fala": "Jogo de memória de madeira.",
+   "legenda": "Jogo de memória de madeira."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "24 peças"
+    ],
+    [
+     "principal",
+     "Dado colorido"
+    ]
+   ],
+   "fala": "São 24 peças e um dado colorido.",
+   "legenda": "São 24 peças e um dado colorido."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 80.2
+}

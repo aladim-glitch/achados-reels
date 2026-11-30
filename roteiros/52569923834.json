@@ -1,0 +1,78 @@
+{
+ "formula": "14",
+ "palavras_chave": [
+  "kit relógio feminino",
+  "relógio digital led",
+  "presente feminino"
+ ],
+ "abertura": "Presente de Natal pronto, já na caixa.",
+ "capa_titulo": [
+  "PRESENTE",
+  "DE NATAL"
+ ],
+ "titulo_tela": "Kit Relógio Feminino",
+ "busca": "kit relógio digital feminino pulseira",
+ "beneficios": [
+  "Relógio digital LED feminino",
+  "Pulseira com berloque",
+  "Vem com caixa para presente"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "PRESENTE",
+    "DE NATAL?"
+   ],
+   "fala": "Você ainda não comprou presente de Natal? Esse kit já vem na caixa.",
+   "legenda": "Você ainda não comprou presente de Natal? Esse kit já vem na caixa."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Presente de",
+    "última hora"
+   ],
+   "fala": "Presente de última hora dá trabalho.",
+   "legenda": "Presente de última hora dá trabalho."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "RELÓGIO LED",
+    "+ PULSEIRA"
+   ],
+   "sub": "Pulseira com berloque",
+   "fala": "Relógio LED e pulseira com berloque.",
+   "legenda": "Relógio LED e pulseira com berloque."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Relógio digital LED"
+    ],
+    [
+     "principal",
+     "Caixa para presente"
+    ]
+   ],
+   "fala": "Tudo dourado e na caixa pra presente.",
+   "legenda": "Tudo dourado e na caixa pra presente."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 88.0
+}
