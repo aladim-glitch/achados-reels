@@ -241,12 +241,16 @@ def legenda_instagram(p, r, cta_var=None, loja="Shopee"):
         corpo = f"{curto}: {b[0].lower() + b[1:]}."
     else:
         corpo = f"{curto} com {p['desconto_percentual']}% de desconto na {loja}."
-    linhas = [f"🔥 {abertura}", corpo,
+    linhas = [f"🔥 {abertura}", corpo]
+    if r.get("palavras_chave"):  # ig-caption: termos de busca na parte visivel da legenda
+        linhas.append("🔎 " + " · ".join(r["palavras_chave"][:3]))
+    linhas += [
               f"💸 De {brl(p['preco_original'])} por {brl(p['preco_oferta'])}.", ""]
     if cta_var:
         linhas += [cta_var["legenda"], ""]
     linhas += ["🛒 Confira essa e outras ofertas no nosso site:", "achadosdogenio.com.br", "🔗 Link na bio!", ""]
-    tags = ["#publi", "#AchadosDoGenio", f"#{loja}", "#Ofertas", "#Achadinhos", TAG_CATEGORIA.get(p["categoria"], "#Promocao")]
+    # ig-caption: no maximo 5 hashtags (#publi obrigatoria)
+    tags = ["#publi", "#AchadosDoGenio", f"#{loja}", "#Achadinhos", TAG_CATEGORIA.get(p["categoria"], "#Promocao")]
     linhas.append(" ".join(tags))
     return "\n".join(linhas)
 
@@ -297,6 +301,13 @@ def main():
     semente = f"{data}-{a.slot}-{p['id']}"
     contexto = {"problema": any(f["cena"] == "problema" for f in r_base["frases"]), "preco": p["preco_oferta"]}
     var, motivo = aprendizado.sortear_variante(semente, contexto)
+    # orquestrador (Skills ig-reel/achados-instagram): gancho do roteiro com nota pt-BR >= 70 vence o sorteio do gancho;
+    # os outros testes A/B (voz, formato, edicao, CTA, trilha) continuam valendo
+    if float(r_base.get("gancho_nota") or 0) >= 70:
+        var["gancho"] = "roteiro"
+        motivo = f"{motivo} · gancho do roteiro (nota {float(r_base['gancho_nota']):.0f})"
+    if r_base.get("formula"):
+        var["formula"] = str(r_base["formula"])
     if a.variante:
         var.update(json.loads(a.variante))
     r = aplicar_variante(r_base, var, p)
