@@ -193,5 +193,53 @@
    "trilha": "mixkit-158",
    "duracao": "media"
   }
+ },
+ {
+  "id": "58209216473",
+  "data": "2026-11-30",
+  "slot": 0,
+  "categoria": "Beleza e saúde",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "antonio",
+   "formato": "problema_solucao",
+   "edicao": "rapida",
+   "cta": "quero",
+   "trilha": "mixkit-801",
+   "formula": "10",
+   "duracao": "media"
+  }
+ },
+ {
+  "id": "52569923834",
+  "data": "2026-11-30",
+  "slot": 1,
+  "categoria": "Moda",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "francisca",
+   "formato": "direto",
+   "edicao": "rapida",
+   "cta": "envia",
+   "trilha": "mixkit-837",
+   "formula": "14",
+   "duracao": "media"
+  }
+ },
+ {
+  "id": "23299393102",
+  "data": "2026-11-30",
+  "slot": 2,
+  "categoria": "Bebês e crianças",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "francisca",
+   "formato": "problema_solucao",
+   "edicao": "rapida",
+   "cta": "compraria",
+   "trilha": "mixkit-801",
+   "formula": "2",
+   "duracao": "media"
+  }
  }
 ]
