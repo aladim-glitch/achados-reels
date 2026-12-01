@@ -241,5 +241,50 @@
    "formula": "2",
    "duracao": "media"
   }
+ },
+ {
+  "id": "53015243105",
+  "data": "2026-12-01",
+  "slot": 0,
+  "categoria": "Eletrônicos",
+  "variante": {
+   "gancho": "parece_caro",
+   "voz": "antonio",
+   "formato": "direto",
+   "edicao": "media",
+   "cta": "salva",
+   "trilha": "mixkit-837",
+   "duracao": "curta"
+  }
+ },
+ {
+  "id": "58219300064",
+  "data": "2026-12-01",
+  "slot": 1,
+  "categoria": "Games e informática",
+  "variante": {
+   "gancho": "parece_caro",
+   "voz": "antonio",
+   "formato": "direto",
+   "edicao": "rapida",
+   "cta": "compraria",
+   "trilha": "mixkit-158",
+   "duracao": "curta"
+  }
+ },
+ {
+  "id": "58218967385",
+  "data": "2026-12-01",
+  "slot": 2,
+  "categoria": "Esporte e lazer",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "thalita",
+   "formato": "direto",
+   "edicao": "media",
+   "cta": "site",
+   "trilha": "mixkit-158",
+   "duracao": "media"
+  }
  }
 ]
