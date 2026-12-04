@@ -1,0 +1,78 @@
+{
+ "formula": "4",
+ "palavras_chave": [
+  "chinelo feminino",
+  "chinelo bico redondo",
+  "chinelo confortável"
+ ],
+ "abertura": "Chinelo feminino Coqueiro, leve e de bico redondo.",
+ "capa_titulo": [
+  "CHINELO",
+  "PESADO?"
+ ],
+ "titulo_tela": "Chinelo Coqueiro Feminino",
+ "busca": "chinelo feminino coqueiro bico redondo",
+ "beneficios": [
+  "Chinelo feminino",
+  "Leve e confortável",
+  "Bico redondo"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "TROQUE O",
+    "CHINELO"
+   ],
+   "fala": "Troque o chinelo pesado pelo Coqueiro 2026: leve, confortável e com bico redondo.",
+   "legenda": "Troque o chinelo pesado pelo Coqueiro 2026: leve, confortável e com bico redondo."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Chinelo pesado",
+    "cansa o pé"
+   ],
+   "fala": "Chinelo pesado cansa o pé.",
+   "legenda": "Chinelo pesado cansa o pé."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "CHINELO",
+    "COQUEIRO"
+   ],
+   "sub": "Leve e confortável",
+   "fala": "Chinelo Coqueiro, leve e confortável.",
+   "legenda": "Chinelo Coqueiro, leve e confortável."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Leve"
+    ],
+    [
+     "principal",
+     "Bico redondo"
+    ]
+   ],
+   "fala": "É leve e tem bico redondo.",
+   "legenda": "É leve e tem bico redondo."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 80.4
+}

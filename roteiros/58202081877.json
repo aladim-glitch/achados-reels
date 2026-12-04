@@ -1,0 +1,78 @@
+{
+ "formula": "20",
+ "palavras_chave": [
+  "relógio infantil",
+  "relógio à prova d'água",
+  "relógio digital infantil"
+ ],
+ "abertura": "Relógio infantil digital à prova d'água, com cronômetro e LED.",
+ "capa_titulo": [
+  "RELÓGIO",
+  "CARO?"
+ ],
+ "titulo_tela": "Relógio Infantil Digital",
+ "busca": "relógio infantil digital prova d'água",
+ "beneficios": [
+  "À prova d'água",
+  "Cronômetro",
+  "Luz de LED"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "SEM RELÓGIO",
+    "CARO"
+   ],
+   "fala": "Você não precisa de relógio caro pra criança: esse aguenta até 50 metros de água.",
+   "legenda": "Você não precisa de relógio caro pra criança: esse aguenta até 50 metros de água."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Relógio caro",
+    "pra criança"
+   ],
+   "fala": "Relógio caro pra criança?",
+   "legenda": "Relógio caro pra criança?"
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "RELÓGIO",
+    "INFANTIL"
+   ],
+   "sub": "À prova d'água, com LED",
+   "fala": "Relógio digital à prova d'água.",
+   "legenda": "Relógio digital à prova d'água."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Cronômetro"
+    ],
+    [
+     "principal",
+     "Luz de LED"
+    ]
+   ],
+   "fala": "Tem cronômetro e luz de LED.",
+   "legenda": "Tem cronômetro e luz de LED."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 73.6
+}

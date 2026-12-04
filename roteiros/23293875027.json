@@ -1,0 +1,78 @@
+{
+ "formula": "3",
+ "palavras_chave": [
+  "caixa de som bluetooth",
+  "caixinha de som à prova d'água",
+  "caixa de som portátil"
+ ],
+ "abertura": "Caixa de som Bluetooth portátil Inova Go4 Pro com luz RGB.",
+ "capa_titulo": [
+  "CAIXA DE SOM",
+  "À PROVA D'ÁGUA"
+ ],
+ "titulo_tela": "Inova Go4 Pro",
+ "busca": "caixa de som bluetooth inova go4 pro",
+ "beneficios": [
+  "Bluetooth sem fio",
+  "Luz RGB",
+  "À prova d'água"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "À PROVA",
+    "D'ÁGUA"
+   ],
+   "fala": "Ninguém te conta que a Inova Go4 Pro com luz RGB é à prova d'água.",
+   "legenda": "Ninguém te conta que a Inova Go4 Pro com luz RGB é à prova d'água."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Caixa de som",
+    "e se molhar?"
+   ],
+   "fala": "Caixa de som e se molhar?",
+   "legenda": "Caixa de som e se molhar?"
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "INOVA",
+    "GO4 PRO"
+   ],
+   "sub": "Bluetooth, sem fio",
+   "fala": "Inova Go4 Pro, Bluetooth e sem fio.",
+   "legenda": "Inova Go4 Pro, Bluetooth e sem fio."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Luz RGB"
+    ],
+    [
+     "principal",
+     "Portátil"
+    ]
+   ],
+   "fala": "Tem luz RGB e é portátil.",
+   "legenda": "Tem luz RGB e é portátil."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 73.0
+}
