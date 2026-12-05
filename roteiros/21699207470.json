@@ -1,0 +1,78 @@
+{
+ "formula": "7",
+ "palavras_chave": [
+  "guarda-chuva automático",
+  "guarda-chuva dobrável",
+  "sombrinha proteção UV"
+ ],
+ "abertura": "Guarda-chuva automático dobrável com proteção solar UV e varetas reforçadas.",
+ "capa_titulo": [
+  "GUARDA-CHUVA",
+  "REFORÇADO"
+ ],
+ "titulo_tela": "Guarda-chuva automático",
+ "busca": "guarda-chuva automatico protecao uv",
+ "beneficios": [
+  "Abre automático",
+  "Proteção solar UV",
+  "Dobrável"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "QUEBROU",
+    "NO VENTO?"
+   ],
+   "fala": "Seu guarda-chuva quebra no primeiro vento? Este tem varetas reforçadas.",
+   "legenda": "Seu guarda-chuva quebra no primeiro vento? Este tem varetas reforçadas."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Vareta fraca",
+    "entorta fácil"
+   ],
+   "fala": "Vareta fraca entorta fácil.",
+   "legenda": "Vareta fraca entorta fácil."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "VARETAS",
+    "REFORÇADAS"
+   ],
+   "sub": "Automático e dobrável",
+   "fala": "Varetas reforçadas, automático e dobrável.",
+   "legenda": "Varetas reforçadas, automático e dobrável."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Proteção solar UV"
+    ],
+    [
+     "principal",
+     "Dobrável"
+    ]
+   ],
+   "fala": "Tem proteção solar UV e dobra.",
+   "legenda": "Tem proteção solar UV e dobra."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 76.4
+}

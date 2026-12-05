@@ -1,0 +1,78 @@
+{
+ "formula": "20",
+ "palavras_chave": [
+  "brinquedo para cachorro",
+  "corda para cachorro",
+  "brinquedo de corda"
+ ],
+ "abertura": "Brinquedo de corda trançada resistente para cães.",
+ "capa_titulo": [
+  "CORDA PARA",
+  "CACHORRO"
+ ],
+ "titulo_tela": "Corda trançada pet",
+ "busca": "brinquedo corda trançada cachorro",
+ "beneficios": [
+  "Corda trançada",
+  "Resistente",
+  "Massageia a gengiva"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "SEM BRINQUEDO",
+    "FRÁGIL"
+   ],
+   "fala": "Você não precisa de brinquedo frágil. Esta corda trançada massageia a gengiva.",
+   "legenda": "Você não precisa de brinquedo frágil. Esta corda trançada massageia a gengiva."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Brinquedo frágil",
+    "acaba rápido"
+   ],
+   "fala": "Brinquedo frágil acaba rápido.",
+   "legenda": "Brinquedo frágil acaba rápido."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "CORDA",
+    "TRANÇADA"
+   ],
+   "sub": "Resistente para cães",
+   "fala": "Corda trançada e resistente para cães.",
+   "legenda": "Corda trançada e resistente para cães."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Massageia a gengiva"
+    ],
+    [
+     "principal",
+     "Ajuda na limpeza dos dentes"
+    ]
+   ],
+   "fala": "Massageia a gengiva e ajuda na limpeza dos dentes.",
+   "legenda": "Massageia a gengiva e ajuda na limpeza dos dentes."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 80.0
+}
