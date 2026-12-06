@@ -466,5 +466,50 @@
    "trilha": "mixkit-801",
    "duracao": "media"
   }
+ },
+ {
+  "id": "58260499776",
+  "data": "2026-12-06",
+  "slot": 0,
+  "categoria": "Papelaria e hobbies",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "antonio",
+   "formato": "direto",
+   "edicao": "media",
+   "cta": "envia",
+   "trilha": "mixkit-801",
+   "duracao": "media"
+  }
+ },
+ {
+  "id": "29227935282",
+  "data": "2026-12-06",
+  "slot": 1,
+  "categoria": "Automotivo",
+  "variante": {
+   "gancho": "parece_caro",
+   "voz": "thalita",
+   "formato": "direto",
+   "edicao": "media",
+   "cta": "quero",
+   "trilha": "mixkit-801",
+   "duracao": "curta"
+  }
+ },
+ {
+  "id": "58211962591",
+  "data": "2026-12-06",
+  "slot": 2,
+  "categoria": "Mercado",
+  "variante": {
+   "gancho": "usaria",
+   "voz": "antonio",
+   "formato": "direto",
+   "edicao": "rapida",
+   "cta": "quero",
+   "trilha": "mixkit-1147",
+   "duracao": "curta"
+  }
  }
 ]
