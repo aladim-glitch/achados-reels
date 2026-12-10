@@ -651,5 +651,50 @@
    "trilha": "mixkit-837",
    "duracao": "curta"
   }
+ },
+ {
+  "id": "18999838049",
+  "data": "2026-12-10",
+  "slot": 0,
+  "categoria": "Automotivo",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "francisca",
+   "formato": "direto",
+   "edicao": "media",
+   "cta": "compraria",
+   "trilha": "mixkit-158",
+   "duracao": "curta"
+  }
+ },
+ {
+  "id": "58256674265",
+  "data": "2026-12-10",
+  "slot": 1,
+  "categoria": "Mercado",
+  "variante": {
+   "gancho": "parece_caro",
+   "voz": "thalita",
+   "formato": "direto",
+   "edicao": "rapida",
+   "cta": "compraria",
+   "trilha": "mixkit-288",
+   "duracao": "curta"
+  }
+ },
+ {
+  "id": "58221634701",
+  "data": "2026-12-10",
+  "slot": 2,
+  "categoria": "Casa e cozinha",
+  "variante": {
+   "gancho": "usaria",
+   "voz": "francisca",
+   "formato": "direto",
+   "edicao": "media",
+   "cta": "envia",
+   "trilha": "mixkit-837",
+   "duracao": "media"
+  }
  }
 ]
