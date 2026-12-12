@@ -741,5 +741,53 @@
    "trilha": "mixkit-837",
    "duracao": "media"
   }
+ },
+ {
+  "id": "51963664338",
+  "data": "2026-12-12",
+  "slot": 0,
+  "categoria": "Eletrônicos",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "thalita",
+   "formato": "problema_solucao",
+   "edicao": "media",
+   "cta": "envia",
+   "trilha": "mixkit-801",
+   "formula": "10",
+   "duracao": "media"
+  }
+ },
+ {
+  "id": "40283776943",
+  "data": "2026-12-12",
+  "slot": 1,
+  "categoria": "Games e informática",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "antonio",
+   "formato": "problema_solucao",
+   "edicao": "media",
+   "cta": "site",
+   "trilha": "mixkit-1147",
+   "formula": "2",
+   "duracao": "media"
+  }
+ },
+ {
+  "id": "22799509343",
+  "data": "2026-12-12",
+  "slot": 2,
+  "categoria": "Esporte e lazer",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "francisca",
+   "formato": "direto",
+   "edicao": "rapida",
+   "cta": "site",
+   "trilha": "mixkit-1147",
+   "formula": "14",
+   "duracao": "media"
+  }
  }
 ]
