@@ -1,0 +1,83 @@
+{
+ "formula": "10",
+ "palavras_chave": [
+  "relógio inteligente feminino",
+  "smartwatch pequeno",
+  "presente de natal"
+ ],
+ "abertura": "Relógio inteligente Mini W10, pequeno e leve, para pensar no presente de Natal.",
+ "capa_titulo": [
+  "RELÓGIO",
+  "MINI E",
+  "LEVE"
+ ],
+ "titulo_tela": "Relógio Mini W10",
+ "busca": "relógio inteligente mini w10",
+ "beneficios": [
+  "Pequeno e leve",
+  "Chamadas por Bluetooth",
+  "Compatível com iOS e Android",
+  "Acompanha capa protetora"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "SEU RELÓGIO",
+    "NÃO ATENDE?"
+   ],
+   "fala": "Se o seu relógio não atende ligação, veja esse Mini W10.",
+   "legenda": "Se o seu relógio não atende ligação, veja esse Mini W10."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Celular no bolso",
+    "Ligação tocando"
+   ],
+   "fala": "O celular toca lá no bolso.",
+   "legenda": "O celular toca lá no bolso."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "MINI W10"
+   ],
+   "sub": "Pequeno e leve",
+   "fala": "Ele faz chamadas por Bluetooth, direto no pulso.",
+   "legenda": "Ele faz chamadas por Bluetooth, direto no pulso."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Chamadas Bluetooth"
+    ],
+    [
+     "principal",
+     "iOS e Android"
+    ],
+    [
+     "principal",
+     "Capa protetora"
+    ]
+   ],
+   "fala": "Funciona com iOS e Android, e tem capa.",
+   "legenda": "Funciona com iOS e Android, e tem capa."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 77.8
+}

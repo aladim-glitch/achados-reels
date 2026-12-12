@@ -1,0 +1,83 @@
+{
+ "formula": "14",
+ "palavras_chave": [
+  "suporte de motor para bicicleta",
+  "bicicleta motorizada",
+  "peças para bike motorizada"
+ ],
+ "abertura": "Suporte em U para prender o motor no quadro da bicicleta motorizada.",
+ "capa_titulo": [
+  "SUPORTE",
+  "DO MOTOR",
+  "EM U"
+ ],
+ "titulo_tela": "Suporte de motor em U",
+ "busca": "suporte do motor bicicleta motorizada",
+ "beneficios": [
+  "Formato U para o quadro",
+  "Para bicicleta motorizada",
+  "Placa, parafusos, porcas e arruelas na foto"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "TEM BIKE",
+    "MOTORIZADA?"
+   ],
+   "fala": "Você tem bicicleta motorizada? Não deixe o motor sem suporte.",
+   "legenda": "Você tem bicicleta motorizada? Não deixe o motor sem suporte."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Motor no quadro",
+    "Precisa fixar"
+   ],
+   "fala": "O motor precisa ficar preso no quadro.",
+   "legenda": "O motor precisa ficar preso no quadro."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "SUPORTE",
+    "EM U"
+   ],
+   "sub": "Para o quadro",
+   "fala": "Esse suporte em formato U abraça o quadro.",
+   "legenda": "Esse suporte em formato U abraça o quadro."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Grampo em U"
+    ],
+    [
+     "principal",
+     "Placa de fixação"
+    ],
+    [
+     "principal",
+     "Porcas e arruelas"
+    ]
+   ],
+   "fala": "Na foto: placa, parafusos, porcas e arruelas.",
+   "legenda": "Na foto: placa, parafusos, porcas e arruelas."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 80.0
+}

@@ -1,0 +1,83 @@
+{
+ "formula": "2",
+ "palavras_chave": [
+  "pendrive tipo c",
+  "pendrive para celular",
+  "pendrive 2 em 1"
+ ],
+ "abertura": "Pendrive 2 em 1 da JASTER, com entrada USB e Type-C.",
+ "capa_titulo": [
+  "PENDRIVE",
+  "COM 2",
+  "ENTRADAS"
+ ],
+ "titulo_tela": "Pendrive 2 em 1",
+ "busca": "pendrive 2 em 1 type c",
+ "beneficios": [
+  "Duas entradas: USB e Type-C",
+  "USB 2.0",
+  "Opções de capacidade no anúncio"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "SÓ ENTRA NO",
+    "COMPUTADOR?"
+   ],
+   "fala": "Seu pendrive só entra no computador? Troque por um 2 em 1.",
+   "legenda": "Seu pendrive só entra no computador? Troque por um 2 em 1."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Arquivo no celular",
+    "Entrada diferente"
+   ],
+   "fala": "A entrada do celular é outra.",
+   "legenda": "A entrada do celular é outra."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "PENDRIVE",
+    "2 EM 1"
+   ],
+   "sub": "USB e Type-C",
+   "fala": "Esse tem USB de um lado e Type-C do outro.",
+   "legenda": "Esse tem USB de um lado e Type-C do outro."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "USB 2.0"
+    ],
+    [
+     "principal",
+     "Entrada Type-C"
+    ],
+    [
+     "principal",
+     "Escolha a capacidade"
+    ]
+   ],
+   "fala": "É USB 2.0, e você escolhe a capacidade.",
+   "legenda": "É USB 2.0, e você escolhe a capacidade."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 100.0
+}
