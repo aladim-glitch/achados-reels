@@ -1,0 +1,83 @@
+{
+ "formula": "13",
+ "palavras_chave": [
+  "escada para gato",
+  "prateleira para gato",
+  "nicho de parede para gatos"
+ ],
+ "abertura": "Degraus e prateleira de parede para o seu gato subir.",
+ "capa_titulo": [
+  "ESCADA",
+  "PARA GATO",
+  "NA PAREDE"
+ ],
+ "titulo_tela": "Degraus para gato",
+ "busca": "prateleira para gato parede",
+ "beneficios": [
+  "2 degraus e 1 prateleira",
+  "Feito em MDF",
+  "Carpete antiderrapante"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "SEU GATO",
+    "QUER SUBIR?"
+   ],
+   "fala": "Seu gato não tem onde subir? Use a parede.",
+   "legenda": "Seu gato não tem onde subir? Use a parede."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Sem lugar alto",
+    "Parede vazia"
+   ],
+   "fala": "Gato gosta de ficar no alto.",
+   "legenda": "Gato gosta de ficar no alto."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "ESCADA",
+    "DE GATO"
+   ],
+   "sub": "Direto na parede",
+   "fala": "Esse kit monta uma escada na parede.",
+   "legenda": "Esse kit monta uma escada na parede."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "2 degraus"
+    ],
+    [
+     "principal",
+     "1 prateleira"
+    ],
+    [
+     "principal",
+     "Carpete antiderrapante"
+    ]
+   ],
+   "fala": "São dois degraus e uma prateleira.",
+   "legenda": "São dois degraus e uma prateleira."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 81.4
+}

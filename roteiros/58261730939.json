@@ -1,0 +1,83 @@
+{
+ "formula": "12",
+ "palavras_chave": [
+  "fluido de radiador",
+  "aditivo para radiador",
+  "fluido orgânico rosa"
+ ],
+ "abertura": "Fluido de radiador orgânico rosa da Würth, já pronto para uso.",
+ "capa_titulo": [
+  "FLUIDO DE",
+  "RADIADOR",
+  "PRONTO"
+ ],
+ "titulo_tela": "Fluido de radiador Würth",
+ "busca": "fluido radiador orgânico rosa wurth",
+ "beneficios": [
+  "Orgânico, cor rosa",
+  "Pronto para uso",
+  "Frasco de 1 litro"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "SÓ ÁGUA NO",
+    "RADIADOR?"
+   ],
+   "fala": "Só água no radiador? Seu carro merece fluido pronto.",
+   "legenda": "Só água no radiador? Seu carro merece fluido pronto."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Só água",
+    "Dúvida na mistura"
+   ],
+   "fala": "Radiador pede o fluido certo.",
+   "legenda": "Radiador pede o fluido certo."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "PRONTO",
+    "PARA USO"
+   ],
+   "sub": "Fluido orgânico rosa",
+   "fala": "Esse Würth orgânico já vem pronto.",
+   "legenda": "Esse Würth orgânico já vem pronto."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Frasco de 1 litro"
+    ],
+    [
+     "principal",
+     "Cor rosa"
+    ],
+    [
+     "principal",
+     "Marca Würth"
+    ]
+   ],
+   "fala": "Um litro. Confira o manual do carro.",
+   "legenda": "Um litro. Confira o manual do carro."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 81.4
+}

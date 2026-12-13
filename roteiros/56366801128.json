@@ -1,0 +1,83 @@
+{
+ "formula": "24",
+ "palavras_chave": [
+  "chaveiro de gato",
+  "chaveiro de pelúcia",
+  "lembrancinha de amigo secreto"
+ ],
+ "abertura": "Chaveiro de pelúcia do gato-coruja Meowl, ideia de lembrancinha de fim de ano.",
+ "capa_titulo": [
+  "CHAVEIRO",
+  "GATO",
+  "CORUJA"
+ ],
+ "titulo_tela": "Chaveiro Meowl",
+ "busca": "chaveiro meowl gato coruja",
+ "beneficios": [
+  "Pelúcia com argola",
+  "Visual de gato-coruja",
+  "Opções de 1, 3 ou 5 unidades"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "SEU CHAVEIRO",
+    "NÃO MIA?"
+   ],
+   "fala": "Seu chaveiro ainda não mia? Conheça o Meowl.",
+   "legenda": "Seu chaveiro ainda não mia? Conheça o Meowl."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Chave sem charme",
+    "Lembrancinha repetida"
+   ],
+   "fala": "Chaveiro comum não tem graça.",
+   "legenda": "Chaveiro comum não tem graça."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "GATO E",
+    "CORUJA"
+   ],
+   "sub": "Pelúcia com argola",
+   "fala": "O Meowl é metade gato, metade coruja.",
+   "legenda": "O Meowl é metade gato, metade coruja."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "1 unidade"
+    ],
+    [
+     "principal",
+     "3 unidades"
+    ],
+    [
+     "principal",
+     "5 unidades"
+    ]
+   ],
+   "fala": "Tem opção de uma, três ou cinco.",
+   "legenda": "Tem opção de uma, três ou cinco."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 100.0
+}
