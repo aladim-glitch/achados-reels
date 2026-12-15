@@ -1,0 +1,77 @@
+{
+ "formula": "12",
+ "palavras_chave": [
+  "capinha redmi note 11",
+  "capa com cordinha"
+ ],
+ "abertura": "Capinha de gatinho com cordinha para Redmi Note 11.",
+ "capa_titulo": [
+  "CAPINHA",
+  "COM CORDINHA"
+ ],
+ "titulo_tela": "Capinha com cordinha",
+ "busca": "capinha redmi note 11 cordinha",
+ "beneficios": [
+  "Para Redmi Note 11 e 11S",
+  "Cordinha de mão",
+  "Suporte"
+ ],
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "SEM",
+    "CORDINHA?"
+   ],
+   "fala": "Você ainda segura o Redmi Note 11 sem cordinha?",
+   "legenda": "Você ainda segura o Redmi Note 11 sem cordinha?"
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Celular escorrega",
+    "Cai da mão"
+   ],
+   "fala": "Celular escorregando da mão?",
+   "legenda": "Celular escorregando da mão?"
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "CAPINHA COM",
+    "CORDINHA"
+   ],
+   "sub": "Redmi Note 11",
+   "fala": "Essa capinha já vem com cordinha e suporte.",
+   "legenda": "Essa capinha já vem com cordinha e suporte."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Cordinha de mão"
+    ],
+    [
+     "principal",
+     "Para Redmi Note 11"
+    ]
+   ],
+   "fala": "Cordinha de mão e serve no Redmi Note 11.",
+   "legenda": "Cordinha de mão e serve no Redmi Note 11."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "views": {
+  "principal": null
+ },
+ "gancho_nota": 100.0
+}

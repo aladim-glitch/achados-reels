@@ -1,0 +1,78 @@
+{
+ "formula": "24",
+ "palavras_chave": [
+  "carro de controle remoto",
+  "brinquedo de montar",
+  "brinquedo educativo"
+ ],
+ "abertura": "Carro de madeira de montar com controle remoto sem fio.",
+ "capa_titulo": [
+  "CARRO DE",
+  "MONTAR"
+ ],
+ "titulo_tela": "Carro RC de montar",
+ "busca": "carro controle remoto montar madeira",
+ "beneficios": [
+  "Montagem de madeira",
+  "Controle remoto sem fio",
+  "Brinquedo educativo"
+ ],
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "SEM TELA",
+    "NO NATAL"
+   ],
+   "fala": "Presente de Natal sem tela: você ainda não viu este carro de montar.",
+   "legenda": "Presente de Natal sem tela: você ainda não viu este carro de montar."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Criança só na tela",
+    "Brinquedo sem graça"
+   ],
+   "fala": "Criança grudada na tela no Natal?",
+   "legenda": "Criança grudada na tela no Natal?"
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "CARRO DE",
+    "MADEIRA RC"
+   ],
+   "sub": "Monta e controla",
+   "fala": "Ele monta o carro de madeira e controla sem fio.",
+   "legenda": "Ele monta o carro de madeira e controla sem fio."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Montagem de madeira"
+    ],
+    [
+     "principal",
+     "Controle sem fio"
+    ]
+   ],
+   "fala": "Montagem de madeira e controle remoto sem fio.",
+   "legenda": "Montagem de madeira e controle remoto sem fio."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "views": {
+  "principal": null
+ },
+ "gancho_nota": 84.2
+}

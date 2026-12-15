@@ -1,0 +1,77 @@
+{
+ "formula": "13",
+ "palavras_chave": [
+  "calcinha canelada",
+  "calcinha cintura alta"
+ ],
+ "abertura": "Calcinha canelada de cintura alta, em várias cores.",
+ "capa_titulo": [
+  "CALCINHA",
+  "CANELADA"
+ ],
+ "titulo_tela": "Calcinha canelada",
+ "busca": "calcinha canelada cintura alta",
+ "beneficios": [
+  "Tecido canelado",
+  "Cintura alta",
+  "Várias cores"
+ ],
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "TROCA A",
+    "CALCINHA"
+   ],
+   "fala": "Você ainda usa a mesma calcinha do Natal passado?",
+   "legenda": "Você ainda usa a mesma calcinha do Natal passado?"
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Calcinha velha",
+    "Sempre a mesma cor"
+   ],
+   "fala": "Calcinha velha, sempre na mesma cor?",
+   "legenda": "Calcinha velha, sempre na mesma cor?"
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "CANELADA",
+    "CINTURA ALTA"
+   ],
+   "sub": "Kit importado",
+   "fala": "Esse kit é canelado, de cintura alta e fio.",
+   "legenda": "Esse kit é canelado, de cintura alta e fio."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Tecido canelado"
+    ],
+    [
+     "principal",
+     "Várias cores"
+    ]
+   ],
+   "fala": "Tecido canelado e várias cores pra escolher.",
+   "legenda": "Tecido canelado e várias cores pra escolher."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "views": {
+  "principal": null
+ },
+ "gancho_nota": 81.4
+}
