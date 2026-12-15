@@ -879,5 +879,50 @@
    "trilha": "mixkit-158",
    "duracao": "media"
   }
+ },
+ {
+  "id": "58219232293",
+  "data": "2026-12-15",
+  "slot": 0,
+  "categoria": "Moda",
+  "variante": {
+   "gancho": "usaria",
+   "voz": "thalita",
+   "formato": "direto",
+   "edicao": "rapida",
+   "cta": "envia",
+   "trilha": "mixkit-837",
+   "duracao": "curta"
+  }
+ },
+ {
+  "id": "22394448523",
+  "data": "2026-12-15",
+  "slot": 1,
+  "categoria": "Bebês e crianças",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "thalita",
+   "formato": "direto",
+   "edicao": "media",
+   "cta": "envia",
+   "trilha": "mixkit-837",
+   "duracao": "media"
+  }
+ },
+ {
+  "id": "23694628006",
+  "data": "2026-12-15",
+  "slot": 2,
+  "categoria": "Eletrônicos",
+  "variante": {
+   "gancho": "usaria",
+   "voz": "antonio",
+   "formato": "direto",
+   "edicao": "media",
+   "cta": "salva",
+   "trilha": "mixkit-1147",
+   "duracao": "curta"
+  }
  }
 ]
