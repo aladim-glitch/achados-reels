@@ -1,0 +1,77 @@
+{
+ "formula": "24",
+ "palavras_chave": [
+  "saída de praia de crochê",
+  "short de tricot feminino"
+ ],
+ "abertura": "Dois shorts saída de praia de crochê para o verão.",
+ "capa_titulo": [
+  "2 SHORTS",
+  "DE CROCHÊ"
+ ],
+ "titulo_tela": "Kit 2 shorts de praia",
+ "busca": "kit short saída de praia crochê",
+ "beneficios": [
+  "Kit com 2 shorts",
+  "Tricot ponto crochê",
+  "Amarração lateral"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "SÓ DE",
+    "BIQUÍNI?"
+   ],
+   "fala": "Vai à praia só de biquíni? Conheça seus 2 novos shorts.",
+   "legenda": "Vai à praia só de biquíni? Conheça seus 2 novos shorts."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Verão chegando",
+    "Falta a saída"
+   ],
+   "fala": "O verão está chegando.",
+   "legenda": "O verão está chegando."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "KIT COM",
+    "2 SHORTS"
+   ],
+   "sub": "Moda verão",
+   "fala": "Kit com dois shorts saída de praia.",
+   "legenda": "Kit com dois shorts saída de praia."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Ponto crochê"
+    ],
+    [
+     "principal",
+     "Amarração lateral"
+    ]
+   ],
+   "fala": "Ponto crochê com amarração na lateral.",
+   "legenda": "Ponto crochê com amarração na lateral."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 84.4
+}

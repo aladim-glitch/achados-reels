@@ -1,0 +1,77 @@
+{
+ "formula": "3",
+ "palavras_chave": [
+  "caneta de limpeza impressora térmica",
+  "limpar cabeça de impressão"
+ ],
+ "abertura": "Caneta para limpar a cabeça de impressão da impressora térmica.",
+ "capa_titulo": [
+  "LIMPEZA DA",
+  "TÉRMICA"
+ ],
+ "titulo_tela": "Caneta de limpeza",
+ "busca": "caneta limpeza impressora térmica",
+ "beneficios": [
+  "Para impressora térmica",
+  "Limpa a cabeça de impressão",
+  "5,8 ml de álcool isopropílico"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "ETIQUETA",
+    "FALHANDO?"
+   ],
+   "fala": "Etiqueta falhando? Ninguém te conta: limpe a impressora.",
+   "legenda": "Etiqueta falhando? Ninguém te conta: limpe a impressora."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Cabeça suja",
+    "Impressão falha"
+   ],
+   "fala": "A cabeça de impressão junta sujeira.",
+   "legenda": "A cabeça de impressão junta sujeira."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "CANETA DE",
+    "LIMPEZA"
+   ],
+   "sub": "Impressora térmica",
+   "fala": "Essa caneta foi feita para limpar ela.",
+   "legenda": "Essa caneta foi feita para limpar ela."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Ponta de limpeza"
+    ],
+    [
+     "principal",
+     "5,8 ml de IPA"
+    ]
+   ],
+   "fala": "Ela vem com álcool isopropílico.",
+   "legenda": "Ela vem com álcool isopropílico."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 81.4
+}

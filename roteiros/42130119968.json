@@ -1,0 +1,77 @@
+{
+ "formula": "18",
+ "palavras_chave": [
+  "comedouro de inox",
+  "pote para cachorro e gato"
+ ],
+ "abertura": "Dois potes grandes de inox para gato ou cachorro.",
+ "capa_titulo": [
+  "2 POTES",
+  "DE INOX"
+ ],
+ "titulo_tela": "Kit 2 potes de inox",
+ "busca": "comedouro inox 900ml pet",
+ "beneficios": [
+  "Kit com 2 potes",
+  "900 ml cada",
+  "Inox com base antiderrapante"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "SÓ UM",
+    "POTE?"
+   ],
+   "fala": "Seu pet só tem um pote? Veja 2 de 900ml.",
+   "legenda": "Seu pet só tem um pote? Veja 2 de 900ml."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Ração",
+    "Água"
+   ],
+   "fala": "Falta lugar para ração e água.",
+   "legenda": "Falta lugar para ração e água."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "2 POTES",
+    "DE INOX"
+   ],
+   "sub": "900 ml cada",
+   "fala": "Com dois potes, cada um tem o seu.",
+   "legenda": "Com dois potes, cada um tem o seu."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Inox"
+    ],
+    [
+     "principal",
+     "Base antiderrapante"
+    ]
+   ],
+   "fala": "São de inox, com base antiderrapante.",
+   "legenda": "São de inox, com base antiderrapante."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 84.4
+}
