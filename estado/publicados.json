@@ -924,5 +924,51 @@
    "trilha": "mixkit-1147",
    "duracao": "curta"
   }
+ },
+ {
+  "id": "22899653046",
+  "data": "2026-12-16",
+  "slot": 0,
+  "categoria": "Games e informática",
+  "variante": {
+   "gancho": "usaria",
+   "voz": "francisca",
+   "formato": "direto",
+   "edicao": "media",
+   "cta": "envia",
+   "trilha": "mixkit-837",
+   "duracao": "curta"
+  }
+ },
+ {
+  "id": "48415870946",
+  "data": "2026-12-16",
+  "slot": 1,
+  "categoria": "Esporte e lazer",
+  "variante": {
+   "gancho": "usaria",
+   "voz": "francisca",
+   "formato": "direto",
+   "edicao": "media",
+   "cta": "quero",
+   "trilha": "mixkit-158",
+   "duracao": "curta"
+  }
+ },
+ {
+  "id": "23697366097",
+  "data": "2026-12-16",
+  "slot": 2,
+  "categoria": "Pet",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "francisca",
+   "formato": "direto",
+   "edicao": "rapida",
+   "cta": "compraria",
+   "trilha": "mixkit-801",
+   "formula": "13",
+   "duracao": "curta"
+  }
  }
 ]
