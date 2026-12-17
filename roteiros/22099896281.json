@@ -1,0 +1,77 @@
+{
+ "formula": "20",
+ "palavras_chave": [
+  "kit marca-texto",
+  "material escolar"
+ ],
+ "abertura": "Kit com 12 marca-textos para sublinhar e destacar.",
+ "capa_titulo": [
+  "12 MARCA",
+  "TEXTOS"
+ ],
+ "titulo_tela": "Kit 12 marca-textos",
+ "busca": "kit marca texto 12 unidades",
+ "beneficios": [
+  "12 unidades",
+  "Ponta chanfrada",
+  "Para sublinhar e destacar"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "SÓ UM",
+    "MARCA-TEXTO?"
+   ],
+   "fala": "Só tem um marca-texto? Você pode ter 12.",
+   "legenda": "Só tem um marca-texto? Você pode ter 12."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Estudos",
+    "Trabalho"
+   ],
+   "fala": "Um só acaba fazendo falta.",
+   "legenda": "Um só acaba fazendo falta."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "KIT COM",
+    "12 UNIDADES"
+   ],
+   "sub": "Material escolar",
+   "fala": "Esse kit vem com doze unidades.",
+   "legenda": "Esse kit vem com doze unidades."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Ponta chanfrada"
+    ],
+    [
+     "principal",
+     "Sublinhar e destacar"
+    ]
+   ],
+   "fala": "Ponta chanfrada para sublinhar e destacar.",
+   "legenda": "Ponta chanfrada para sublinhar e destacar."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 84.4
+}

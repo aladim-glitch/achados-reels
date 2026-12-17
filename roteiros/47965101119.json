@@ -1,0 +1,77 @@
+{
+ "formula": "18",
+ "palavras_chave": [
+  "luz de teto Golf Mk4",
+  "lâmpada de leitura B5"
+ ],
+ "abertura": "Luz de leitura interna para Golf Mk4 e B5. Confira o código da peça antes.",
+ "capa_titulo": [
+  "LUZ DE TETO",
+  "GOLF MK4"
+ ],
+ "titulo_tela": "Luz de teto Golf Mk4",
+ "busca": "luz de leitura interna golf mk4",
+ "beneficios": [
+  "Para Golf Mk4 e B5",
+  "Luz de leitura interna",
+  "Código 1TD947105 / 3B0947105C"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "GOLF SEM",
+    "LUZ?"
+   ],
+   "fala": "Seu Golf sem luz no teto? Veja esta peça.",
+   "legenda": "Seu Golf sem luz no teto? Veja esta peça."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Teto apagado",
+    "Leitura ruim"
+   ],
+   "fala": "Ler no carro fica difícil.",
+   "legenda": "Ler no carro fica difícil."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "LUZ DE",
+    "LEITURA"
+   ],
+   "sub": "Golf Mk4 e B5",
+   "fala": "É a luz de leitura interna completa.",
+   "legenda": "É a luz de leitura interna completa."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "1TD947105"
+    ],
+    [
+     "principal",
+     "3B0947105C"
+    ]
+   ],
+   "fala": "Antes, confira o código da sua peça.",
+   "legenda": "Antes, confira o código da sua peça."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 84.4
+}

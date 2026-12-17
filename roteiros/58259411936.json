@@ -1,0 +1,77 @@
+{
+ "formula": "3",
+ "palavras_chave": [
+  "brigadeiro em pote",
+  "beijinho em pote"
+ ],
+ "abertura": "Brigadeiro e beijinho em pote para os doces do fim de ano.",
+ "capa_titulo": [
+  "DOCE DE",
+  "NATAL"
+ ],
+ "titulo_tela": "Brigadeiro e beijinho",
+ "busca": "kit brigadeiro e beijinho junco 1kg",
+ "beneficios": [
+  "Brigadeiro e beijinho",
+  "Pote de 1,01 kg",
+  "Marca Junco"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "DOCE DE",
+    "NATAL?"
+   ],
+   "fala": "Ninguém te conta: o doce do seu Natal vem pronto.",
+   "legenda": "Ninguém te conta: o doce do seu Natal vem pronto."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Ceia",
+    "Visitas"
+   ],
+   "fala": "Fim de ano já é corrido.",
+   "legenda": "Fim de ano já é corrido."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "DOCE NO",
+    "POTE"
+   ],
+   "sub": "Marca Junco",
+   "fala": "Brigadeiro e beijinho direto do pote.",
+   "legenda": "Brigadeiro e beijinho direto do pote."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Brigadeiro"
+    ],
+    [
+     "principal",
+     "Beijinho"
+    ]
+   ],
+   "fala": "Sabores tradicionais, em pote de um quilo.",
+   "legenda": "Sabores tradicionais, em pote de um quilo."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 81.4
+}
