@@ -1,0 +1,77 @@
+{
+ "formula": "20",
+ "palavras_chave": [
+  "bomba para galão de água",
+  "dispenser de água portátil"
+ ],
+ "abertura": "Bomba elétrica para galão de água, com botão touch.",
+ "capa_titulo": [
+  "BOMBA PARA",
+  "GALÃO USB"
+ ],
+ "titulo_tela": "Bomba elétrica para galão",
+ "busca": "bomba elétrica para galão de água",
+ "beneficios": [
+  "Botão touch",
+  "Bico de aço inox",
+  "Portátil"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "SEM INCLINAR",
+    "O GALÃO"
+   ],
+   "fala": "Você não precisa inclinar o galão só para encher 1 copo.",
+   "legenda": "Você não precisa inclinar o galão só para encher 1 copo."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Galão pesado",
+    "Água na mão"
+   ],
+   "fala": "Inclinar galão cansa.",
+   "legenda": "Inclinar galão cansa."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "BOMBA ELÉTRICA",
+    "PARA GALÃO"
+   ],
+   "sub": "Botão touch",
+   "fala": "Bomba elétrica portátil para galão.",
+   "legenda": "Bomba elétrica portátil para galão."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Botão touch"
+    ],
+    [
+     "principal",
+     "Bico de aço inox"
+    ]
+   ],
+   "fala": "Botão touch e bico de aço inox.",
+   "legenda": "Botão touch e bico de aço inox."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 87.0
+}

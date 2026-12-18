@@ -1,0 +1,77 @@
+{
+ "formula": "7",
+ "palavras_chave": [
+  "aparador de pelos masculino",
+  "aparador de barba recarregável"
+ ],
+ "abertura": "Aparador de pelos Enssu com luz LED, uma ideia de presente para eles.",
+ "capa_titulo": [
+  "APARADOR",
+  "COM LUZ LED"
+ ],
+ "titulo_tela": "Aparador de pelos Enssu",
+ "busca": "aparador de pelos masculino enssu",
+ "beneficios": [
+  "Recarregável",
+  "Luz LED",
+  "Pode aparar a barba"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "SEM LUZ,",
+    "SEM ACERTO"
+   ],
+   "fala": "Você apara a barba sem luz, e a culpa não é sua. Tem LED.",
+   "legenda": "Você apara a barba sem luz, e a culpa não é sua. Tem LED."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Barba no escuro",
+    "Corte irregular"
+   ],
+   "fala": "Sem luz, o corte fica no chute.",
+   "legenda": "Sem luz, o corte fica no chute."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "APARADOR",
+    "RECARREGÁVEL"
+   ],
+   "sub": "Com luz LED",
+   "fala": "O aparador Enssu é recarregável.",
+   "legenda": "O aparador Enssu é recarregável."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Luz LED"
+    ],
+    [
+     "principal",
+     "Pode aparar a barba"
+    ]
+   ],
+   "fala": "Tem luz LED e apara a barba.",
+   "legenda": "Tem luz LED e apara a barba."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 78.8
+}

@@ -1,0 +1,77 @@
+{
+ "formula": "3",
+ "palavras_chave": [
+  "papete feminina confortável",
+  "sandália feminina"
+ ],
+ "abertura": "Papete feminina com estilo refinado e muito conforto.",
+ "capa_titulo": [
+  "PAPETE",
+  "CONFORTÁVEL"
+ ],
+ "titulo_tela": "Papete feminina refinada",
+ "busca": "papete feminina sandália confortável",
+ "beneficios": [
+  "Estilo refinado",
+  "Muito conforto",
+  "Na moda"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "BONITA E",
+    "CONFORTÁVEL"
+   ],
+   "fala": "Ninguém te conta que 1 papete bonita também é confortável.",
+   "legenda": "Ninguém te conta que 1 papete bonita também é confortável."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Sandália bonita",
+    "Pé reclamando"
+   ],
+   "fala": "Bonita, mas incômoda?",
+   "legenda": "Bonita, mas incômoda?"
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "PAPETE",
+    "REFINADA"
+   ],
+   "sub": "Na moda",
+   "fala": "Papete feminina de estilo refinado.",
+   "legenda": "Papete feminina de estilo refinado."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Estilo refinado"
+    ],
+    [
+     "principal",
+     "Muito conforto"
+    ]
+   ],
+   "fala": "Estilo refinado e muito conforto.",
+   "legenda": "Estilo refinado e muito conforto."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 81.4
+}
