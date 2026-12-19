@@ -1063,5 +1063,53 @@
    "formula": "13",
    "duracao": "media"
   }
+ },
+ {
+  "id": "50610138031",
+  "data": "2026-12-19",
+  "slot": 0,
+  "categoria": "Bebês e crianças",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "francisca",
+   "formato": "problema_solucao",
+   "edicao": "rapida",
+   "cta": "salva",
+   "trilha": "mixkit-801",
+   "formula": "24",
+   "duracao": "media"
+  }
+ },
+ {
+  "id": "55265256181",
+  "data": "2026-12-19",
+  "slot": 1,
+  "categoria": "Eletrônicos",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "antonio",
+   "formato": "problema_solucao",
+   "edicao": "rapida",
+   "cta": "envia",
+   "trilha": "mixkit-1147",
+   "formula": "12",
+   "duracao": "media"
+  }
+ },
+ {
+  "id": "25018656337",
+  "data": "2026-12-19",
+  "slot": 2,
+  "categoria": "Games e informática",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "antonio",
+   "formato": "problema_solucao",
+   "edicao": "rapida",
+   "cta": "salva",
+   "trilha": "mixkit-837",
+   "formula": "3",
+   "duracao": "media"
+  }
  }
 ]
