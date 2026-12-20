@@ -1111,5 +1111,53 @@
    "formula": "3",
    "duracao": "media"
   }
+ },
+ {
+  "id": "58269732309",
+  "data": "2026-12-20",
+  "slot": 0,
+  "categoria": "Esporte e lazer",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "thalita",
+   "formato": "direto",
+   "edicao": "rapida",
+   "cta": "salva",
+   "trilha": "mixkit-158",
+   "formula": "24",
+   "duracao": "media"
+  }
+ },
+ {
+  "id": "42130119968",
+  "data": "2026-12-20",
+  "slot": 1,
+  "categoria": "Pet",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "antonio",
+   "formato": "problema_solucao",
+   "edicao": "media",
+   "cta": "quero",
+   "trilha": "mixkit-801",
+   "formula": "18",
+   "duracao": "media"
+  }
+ },
+ {
+  "id": "22099896281",
+  "data": "2026-12-20",
+  "slot": 2,
+  "categoria": "Papelaria e hobbies",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "francisca",
+   "formato": "problema_solucao",
+   "edicao": "rapida",
+   "cta": "compraria",
+   "trilha": "mixkit-1147",
+   "formula": "20",
+   "duracao": "media"
+  }
  }
 ]
