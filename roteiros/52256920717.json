@@ -1,0 +1,76 @@
+{
+ "formula": "10",
+ "palavras_chave": [
+  "psyllium husk",
+  "fibra natural"
+ ],
+ "abertura": "Psyllium husk natural, em pacote de 1 kg.",
+ "capa_titulo": [
+  "PSYLLIUM",
+  "TOTALMENTE NATURAL"
+ ],
+ "titulo_tela": "Psyllium husk natural",
+ "busca": "psyllium husk fibra natural 1kg",
+ "beneficios": [
+  "Totalmente natural",
+  "Opções de 250 g a 1 kg"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "FIBRA TODO",
+    "DIA?"
+   ],
+   "fala": "Se você não come fibra todo dia, 1 quilo de psyllium resolve.",
+   "legenda": "Se você não come fibra todo dia, 1 quilo de psyllium resolve."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Pouca fibra",
+    "Rotina corrida"
+   ],
+   "fala": "Fibra faz falta na rotina.",
+   "legenda": "Fibra faz falta na rotina."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "PSYLLIUM",
+    "HUSK"
+   ],
+   "sub": "Totalmente natural",
+   "fala": "Psyllium husk, fibra Totalmente natural.",
+   "legenda": "Psyllium husk, fibra Totalmente natural."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Totalmente natural"
+    ],
+    [
+     "principal",
+     "Pacotes de 250 g a 1 kg"
+    ]
+   ],
+   "fala": "Totalmente natural, em vários tamanhos.",
+   "legenda": "Totalmente natural, em vários tamanhos."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 80.0
+}
