@@ -1159,5 +1159,53 @@
    "formula": "20",
    "duracao": "media"
   }
+ },
+ {
+  "id": "47965101119",
+  "data": "2026-12-21",
+  "slot": 0,
+  "categoria": "Automotivo",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "antonio",
+   "formato": "problema_solucao",
+   "edicao": "rapida",
+   "cta": "site",
+   "trilha": "mixkit-158",
+   "formula": "18",
+   "duracao": "media"
+  }
+ },
+ {
+  "id": "58259411936",
+  "data": "2026-12-21",
+  "slot": 1,
+  "categoria": "Mercado",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "antonio",
+   "formato": "problema_solucao",
+   "edicao": "rapida",
+   "cta": "envia",
+   "trilha": "mixkit-1147",
+   "formula": "3",
+   "duracao": "media"
+  }
+ },
+ {
+  "id": "58221415016",
+  "data": "2026-12-21",
+  "slot": 2,
+  "categoria": "Casa e cozinha",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "francisca",
+   "formato": "direto",
+   "edicao": "rapida",
+   "cta": "site",
+   "trilha": "mixkit-288",
+   "formula": "20",
+   "duracao": "media"
+  }
  }
 ]
