@@ -1,0 +1,77 @@
+{
+ "formula": "2",
+ "palavras_chave": [
+  "suporte de celular para carro",
+  "suporte veicular"
+ ],
+ "abertura": "Suporte de celular para carro, firme na saída de ar.",
+ "capa_titulo": [
+  "SUPORTE",
+  "PARA CARRO"
+ ],
+ "titulo_tela": "Suporte de celular veicular",
+ "busca": "suporte celular carro BYD Dolphin",
+ "beneficios": [
+  "Fixação elétrica",
+  "Para BYD Dolphin GS",
+  "Edição de condução inteligente"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "PARE DE",
+    "SEGURAR"
+   ],
+   "fala": "Pare de segurar o celular no carro. Prenda na saída de ar.",
+   "legenda": "Pare de segurar o celular no carro. Prenda na saída de ar."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Celular solto",
+    "Mão ocupada"
+   ],
+   "fala": "Celular solto atrapalha.",
+   "legenda": "Celular solto atrapalha."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "SUPORTE",
+    "DE CARRO"
+   ],
+   "sub": "Fixação elétrica",
+   "fala": "Suporte com fixação elétrica para o painel.",
+   "legenda": "Suporte com fixação elétrica para o painel."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Para BYD Dolphin GS"
+    ],
+    [
+     "principal",
+     "Fixação elétrica"
+    ]
+   ],
+   "fala": "Feito para o BYD Dolphin GS.",
+   "legenda": "Feito para o BYD Dolphin GS."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 80.2
+}

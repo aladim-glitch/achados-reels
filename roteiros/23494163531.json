@@ -1,0 +1,77 @@
+{
+ "formula": "7",
+ "palavras_chave": [
+  "tira pelos de roupa",
+  "removedor de bolinhas"
+ ],
+ "abertura": "Removedor de bolinhas elétrico e recarregável para roupas.",
+ "capa_titulo": [
+  "TIRA",
+  "BOLINHAS"
+ ],
+ "titulo_tela": "Papa-bolinhas elétrico",
+ "busca": "papa bolinhas elétrico removedor de pelos roupas",
+ "beneficios": [
+  "Remove bolinhas dos tecidos",
+  "Recarregável via USB-C",
+  "Sem fio"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "SUÉTER COM",
+    "BOLINHAS?"
+   ],
+   "fala": "Suéter com bolinhas não é culpa sua. Tem conserto rápido.",
+   "legenda": "Suéter com bolinhas não é culpa sua. Tem conserto rápido."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Roupa cheia",
+    "de bolinhas"
+   ],
+   "fala": "Roupa velha antes da hora.",
+   "legenda": "Roupa velha antes da hora."
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "PAPA",
+    "BOLINHAS"
+   ],
+   "sub": "Sem fio e recarregável",
+   "fala": "Removedor elétrico, sem fio e recarregável.",
+   "legenda": "Removedor elétrico, sem fio e recarregável."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Recarrega por USB-C"
+    ],
+    [
+     "principal",
+     "Sem fio, leve"
+    ]
+   ],
+   "fala": "Recarrega por USB-C e é leve.",
+   "legenda": "Recarrega por USB-C e é leve."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 81.4
+}
