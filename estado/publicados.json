@@ -1207,5 +1207,52 @@
    "formula": "20",
    "duracao": "media"
   }
+ },
+ {
+  "id": "58252535711",
+  "data": "2026-12-22",
+  "slot": 0,
+  "categoria": "Beleza e saúde",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "thalita",
+   "formato": "direto",
+   "edicao": "media",
+   "cta": "envia",
+   "trilha": "mixkit-288",
+   "formula": "7",
+   "duracao": "curta"
+  }
+ },
+ {
+  "id": "58271127748",
+  "data": "2026-12-22",
+  "slot": 1,
+  "categoria": "Moda",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "antonio",
+   "formato": "problema_solucao",
+   "edicao": "media",
+   "cta": "salva",
+   "trilha": "mixkit-801",
+   "formula": "3",
+   "duracao": "media"
+  }
+ },
+ {
+  "id": "49669323569",
+  "data": "2026-12-22",
+  "slot": 2,
+  "categoria": "Bebês e crianças",
+  "variante": {
+   "gancho": "usaria",
+   "voz": "thalita",
+   "formato": "direto",
+   "edicao": "rapida",
+   "cta": "salva",
+   "trilha": "mixkit-1147",
+   "duracao": "curta"
+  }
  }
 ]
