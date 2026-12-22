@@ -1,0 +1,78 @@
+{
+ "formula": "2",
+ "palavras_chave": [
+  "kit médico infantil",
+  "maleta de médico brinquedo",
+  "brinquedo educativo"
+ ],
+ "abertura": "Kit médico infantil em maleta que vira consultório, uma ideia de presente para crianças.",
+ "capa_titulo": [
+  "MALETA",
+  "CONSULTÓRIO"
+ ],
+ "titulo_tela": "Kit médico infantil",
+ "busca": "kit médico infantil maleta consultório brinquedo",
+ "beneficios": [
+  "Maleta com acessórios",
+  "Vira consultório",
+  "Brinquedo educativo"
+ ],
+ "views": {
+  "principal": null
+ },
+ "frases": [
+  {
+   "cena": "hook",
+   "tela": [
+    "PEÇA SOLTA?",
+    "USE MALETA"
+   ],
+   "fala": "Pare de juntar peça solta. Use uma maleta que vira consultório.",
+   "legenda": "Pare de juntar peça solta. Use uma maleta que vira consultório."
+  },
+  {
+   "cena": "problema",
+   "itens": [
+    "Peças pela casa",
+    "Brinquedo espalhado"
+   ],
+   "fala": "Brinquedo espalhado pela casa toda?",
+   "legenda": "Brinquedo espalhado pela casa toda?"
+  },
+  {
+   "cena": "solucao",
+   "rotulo": "A SOLUÇÃO",
+   "tela": [
+    "KIT MÉDICO",
+    "INFANTIL"
+   ],
+   "sub": "Brinquedo educativo",
+   "fala": "Kit médico infantil em formato de maleta.",
+   "legenda": "Kit médico infantil em formato de maleta."
+  },
+  {
+   "cena": "detalhe",
+   "itens": [
+    [
+     "principal",
+     "Estetoscópio"
+    ],
+    [
+     "principal",
+     "Vira consultório"
+    ]
+   ],
+   "fala": "Tem estetoscópio, seringa de brinquedo e mais.",
+   "legenda": "Tem estetoscópio, seringa de brinquedo e mais."
+  },
+  {
+   "cena": "preco"
+  },
+  {
+   "cena": "cta",
+   "fala": "Confira no link da bio!",
+   "legenda": "Confira no link da bio!"
+  }
+ ],
+ "gancho_nota": 78.8
+}
