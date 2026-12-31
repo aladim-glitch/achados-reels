@@ -1617,5 +1617,50 @@
    "trilha": "mixkit-837",
    "duracao": "media"
   }
+ },
+ {
+  "id": "22694244138",
+  "data": "2026-12-31",
+  "slot": 0,
+  "categoria": "Esporte e lazer",
+  "variante": {
+   "gancho": "roteiro",
+   "voz": "antonio",
+   "formato": "direto",
+   "edicao": "media",
+   "cta": "salva",
+   "trilha": "mixkit-801",
+   "duracao": "curta"
+  }
+ },
+ {
+  "id": "22698671198",
+  "data": "2026-12-31",
+  "slot": 1,
+  "categoria": "Pet",
+  "variante": {
+   "gancho": "parece_caro",
+   "voz": "antonio",
+   "formato": "direto",
+   "edicao": "rapida",
+   "cta": "envia",
+   "trilha": "mixkit-837",
+   "duracao": "curta"
+  }
+ },
+ {
+  "id": "43906691136",
+  "data": "2026-12-31",
+  "slot": 2,
+  "categoria": "Papelaria e hobbies",
+  "variante": {
+   "gancho": "usaria",
+   "voz": "thalita",
+   "formato": "direto",
+   "edicao": "media",
+   "cta": "salva",
+   "trilha": "mixkit-837",
+   "duracao": "curta"
+  }
  }
 ]
