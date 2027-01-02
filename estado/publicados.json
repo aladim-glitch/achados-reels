@@ -1707,5 +1707,50 @@
    "trilha": "mixkit-1147",
    "duracao": "curta"
   }
+ },
+ {
+  "id": "23698858029",
+  "data": "2027-01-02",
+  "slot": 0,
+  "categoria": "Beleza e saúde",
+  "variante": {
+   "gancho": "menos_de",
+   "voz": "francisca",
+   "formato": "direto",
+   "edicao": "media",
+   "cta": "quero",
+   "trilha": "mixkit-288",
+   "duracao": "curta"
+  }
+ },
+ {
+  "id": "24995773860",
+  "data": "2027-01-02",
+  "slot": 1,
+  "categoria": "Moda",
+  "variante": {
+   "gancho": "usaria",
+   "voz": "antonio",
+   "formato": "direto",
+   "edicao": "rapida",
+   "cta": "compraria",
+   "trilha": "mixkit-158",
+   "duracao": "curta"
+  }
+ },
+ {
+  "id": "22399137989",
+  "data": "2027-01-02",
+  "slot": 2,
+  "categoria": "Bebês e crianças",
+  "variante": {
+   "gancho": "menos_de",
+   "voz": "francisca",
+   "formato": "direto",
+   "edicao": "media",
+   "cta": "quero",
+   "trilha": "mixkit-801",
+   "duracao": "curta"
+  }
  }
 ]
